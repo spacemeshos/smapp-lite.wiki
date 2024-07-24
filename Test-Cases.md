@@ -9,6 +9,7 @@
 1. Verify that clicking "Create New Wallet" navigates the user to the mnemonic phrase page.
 1. Verify that the mnemonic phrase page loads successfully (no UI issues, errors, or latency).
 1. Check that the page displays a 24-word mnemonic phrase in a numbered grid. All random.
+
 #### Back
 1. Verify the presence and correct functionality of a "Back" button.
 1. Verify that clicking "Back" navigates the user back to the main page.
@@ -28,3 +29,20 @@
 1. Verify that clicking "Next Step" navigates the user to the next appropriate page: Mnemonics confirmation step
 1. Verify that the 24-word mnemonic phrase is carried over correctly to the next step.
 
+### Edge Cases
+1. Verify that reloading the mnemonic phrase page generates a new mnemonic phrase.
+1. Ensure that user confirmation is required if the page is reloaded (to prevent accidental data loss).
+1. Check behavior when the session expires while on the mnemonic phrase page.
+1. Check behavior when the session expires while on the password setup page.
+1. Ensure the user is redirected to the login/main page appropriately.
+1. Verify behavior if clipboard permissions are denied.
+1. Ensure an appropriate error message is displayed if clipboard access is not available.
+
+### Usability and UI/UX
+1. Test the above features across different browsers (Chrome, Firefox, Safari, Edge).
+1. Ensure consistent behavior and appearance across browsers.
+1. Verify that the mnemonic phrase page is responsive on different screen sizes.
+1. Ensure all buttons and mnemonic words are accessible and readable on mobile devices.
+1. Ensure that the UI elements (buttons, grid) are consistent with the overall app design.
+1. Verify that button labels are clear and understandable.
+1. Check that buttons are accessible via keyboard navigation.
