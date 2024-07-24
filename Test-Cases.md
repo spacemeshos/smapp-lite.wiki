@@ -61,9 +61,45 @@
 1. Check behavior when attempting to click "Next Step" with only some of the words correctly placed.
 
 ## Password Setup Page
+1. Verify the password setup page loads successfully.
+1. Ensure the "Set the password:" input field is visible and accepts input.
+1. Ensure the "Confirm the password:" input field is visible and accepts input.
+1. Verify that by default input is hidden and replaced by "*".
+1. Check that the page displays eye icon buttons for both input fields.
+1. Check that both input fields have the placeholder text "Enter password".
+1. Check that the page displays: "Back" button.
+1. Check that the page displays: Green "Create Wallet" button.
+1. Verify clicking the eye icon reveals the entered password in the "Set the password:" field.
+1. Verify clicking the eye icon reveals the entered password in the "Confirm the password:" field.
+1. Ensure clicking the eye icon again hides the password.
+1. Verify that the "Confirm the password:" field must match the "Set the password:" field.
+1. Verify an appropriate error message is shown if the passwords in the "Set the password" and "Confirm the password" fields do not match.
+1. Verify the system correctly handles and accepts special characters in the password fields.
+
+**Password Requirements Validation**
+1. Verify the password must be at least 8 characters long.
+1. Ensure the password must include at least one uppercase letter.
+1. Ensure the password must include at least one lowercase letter.
+1. Ensure the password must include at least one number.
+1. Ensure the password must include at least one special character.
+1. Verify an appropriate error message is shown if the password does not meet the requirements.
+1. Ensure that pasting passwords into the input fields is handled correctly.
+1. Verify that passwords pasted into the fields must still meet the validation criteria.
+
+**Back Button**
+1. Verify clicking the "Back" button navigates the user back to the mnemonic confirmation page.
+1. Ensure that any entered passwords are not retained when navigating back.
+
+**Create Wallet Button**
+1. Verify the "Create Wallet" button is disabled if the password fields are empty or passwords do not meet requirements.
+1. Ensure the "Create Wallet" button is enabled only when both password fields are filled, match, and meet the requirements.
+1. Verify clicking the "Create Wallet" button with valid passwords successfully creates the wallet.
+1. Ensure the user is navigated to the wallet dashboard page upon successful wallet creation.
+1. Check behavior when clicking "Create Wallet" with both password fields empty.
+1. Check behavior when clicking "Create Wallet" with only one of the password fields filled.
 
 
-### Edge Cases
+## Edge Cases
 1. Verify that reloading the mnemonic phrase page generates a new mnemonic phrase.
 1. Ensure the user is prompted to start the process again if the page is reloaded on the further steps.
 1. Ensure that user confirmation is required if the page is reloaded (to prevent accidental data loss).
@@ -73,7 +109,7 @@
 1. Verify behavior if clipboard permissions are denied.
 1. Ensure an appropriate error message is displayed if clipboard access is not available.
 
-### Usability and UI/UX
+## Usability and UI/UX
 1. Test the above features across different browsers (Chrome, Firefox, Safari, Edge).
 1. Ensure consistent behavior and appearance across browsers.
 1. Verify that the mnemonic phrase page is responsive on different screen sizes.
@@ -82,3 +118,4 @@
 1. Verify that button labels are clear and understandable.
 1. Check that buttons are accessible via keyboard navigation.
 1. Verify the page loads quickly and performs smoothly during drag-and-drop actions.
+1. Ensure no significant lag or delay is experienced.
