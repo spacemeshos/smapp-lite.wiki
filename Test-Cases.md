@@ -119,3 +119,28 @@
 1. Check that buttons are accessible via keyboard navigation.
 1. Verify the page loads quickly and performs smoothly during drag-and-drop actions.
 1. Ensure no significant lag or delay is experienced.
+
+# Recover Your Wallet
+
+1. Verify the "Recover wallet from mnemonics" page loads successfully.
+1. Check that the page displays the following elements: "Back" button, "Next Step" button.
+1. Check that the page displays: Input field with the note "Please put your 12-word or 24-word mnemonic" above it.
+1. Ensure the input field accepts text input.
+1. Verify the input field does not have a placeholder text.
+1. Verify that the input field accepts exactly 12 or 24 words.
+1. Ensure that any incorrect number of words (less than 12 or between 13-23 or more than 24) displays an appropriate error message.
+1. Check that the input field accepts words without numbering or special formatting.
+1. Ensure that extra spaces, tabs, or formatting issues prevent the acceptance of a valid phrase.
+1. Verify that the system identifies and rejects invalid (inexistent) mnemonic phrases.
+1. Ensure an appropriate error message is shown for invalid phrases (e.g., incorrect words, wrong number of words).
+1. Ensure the system correctly identifies valid phrases without case sensitivity.
+
+**Back Button**
+1. Verify clicking the "Back" button navigates the user back to the main page.
+1. Ensure that any entered mnemonic phrase is not retained when navigating back.
+
+**Next Step Button**
+1. Verify the "Next Step" button is disabled if the input field is empty or contains an incorrect number of words.
+1. Ensure the "Next Step" button is enabled only when a valid 12-word or 24-word mnemonic phrase is entered.
+1. Verify that clicking the "Next Step" button with a valid mnemonic phrase navigates the user to the password setup screen.
+1. Ensure the password setup screen is the same as in the "Create new wallet" process.
