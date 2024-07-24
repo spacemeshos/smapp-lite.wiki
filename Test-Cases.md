@@ -144,3 +144,14 @@
 1. Ensure the "Next Step" button is enabled only when a valid 12-word or 24-word mnemonic phrase is entered.
 1. Verify that clicking the "Next Step" button with a valid mnemonic phrase navigates the user to the password setup screen.
 1. Ensure the password setup screen is the same as in the "Create new wallet" process.
+
+# Recover Your Wallet
+1. Verify the "Import wallet file" page loads successfully.
+1. Ensure the "Select wallet file" button is visible and clickable.
+1. Verify that clicking the button opens the file selection dialog.
+1. Check that the file selection dialog allows the user to select a wallet file.
+1. Ensure that only valid wallet file types can be selected (i.e., .json).
+1. Ensure the "Setup password" page is visible and meets all the requirements described in the [## Password Setup Page}
+
+
+
